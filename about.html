@@ -52,12 +52,13 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0 40px;disp
 .soc a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--pill);color:var(--ink);display:grid;place-items:center;transition:color .2s,border-color .2s}
 .soc a:hover{color:var(--glow);border-color:var(--glow)}
 :focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:24px;cursor:pointer}
+@media (max-width:720px){nav{flex-wrap:wrap}nav>.btn{margin-left:auto;margin-right:8px}.burger{display:block}nav ul{display:none;order:3;width:100%;flex-direction:column;gap:0;margin-top:12px}nav ul a{display:block;padding:12px 0}nav.open ul{display:flex}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><span>Webside Studio</span><ul><li><a href="./">Work</a></li><li><a href="about" aria-current="page">About</a></li><li><a href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener">Contact</a></li></ul><a class="btn dark" href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%2
-we%20talk%3F" target="_blank" rel="noopener">Start a project</a></nav>
+  <nav><span>Webside Studio</span><ul><li><a href="index.html">Work</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener">Contact</a></li></ul><a class="btn dark" href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener">Start a project</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))">☰</button></nav>
 
   <header class="top">
     <div class="ghost" aria-hidden="true">ABOUT</div>
@@ -71,7 +72,7 @@ we%20talk%3F" target="_blank" rel="noopener">Start a project</a></nav>
       <p>I'm also an engineering student at Tezpur University. Building sites for local businesses across Northeast India started as a side project, and it's now what I do most days.</p>
       <p>Interior work is visual, so the website has to show it well. I focus on clean galleries, fast loading and an easy way for clients to get in touch.</p>
       <div class="tags"><span>Freelance web developer</span><span>Tezpur University</span><span>Assam, India</span></div>
-      <div class="actions"><a class="btn dark" href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener">Work with me</a><a class="btn" href="./">See my work ↗</a></div>
+      <div class="actions"><a class="btn dark" href="https://wa.me/916001274264?text=Hi%20Nibir%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20a%20website%20for%20my%20interior%20business.%20Can%20we%20talk%3F" target="_blank" rel="noopener">Work with me</a><a class="btn" href="index.html">See my work ↗</a></div>
     </div>
   </header>
 
